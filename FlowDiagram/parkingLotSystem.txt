@@ -1,0 +1,44 @@
+Requirement:
+
+There will be an entry and exit point.
+Multiple floors can possible
+Each floor have multiple parking spot
+Multiple vehicle types possible : car , bike and truck …
+Multiple payment methods — upi, cash , card…
+Can be a multiple fee strategy.
+Ticket based entry and exit point.
+
+
+Real worlds objects:
+
+Vehicle – License plate , type.
+Entry gate – generate ticket()
+Exit gate - processExit()
+Floor – List<parking spot>
+Parking spot -isOccupied(), Vehicletype, id
+Parking lot - List<floor>
+Payment Strategy  - upi, card, cash
+Ticket - spot id, floor id, entry time.
+Fee strategy -time based , event based.
+
+How system work –
+
+Entry flow –
+
+Vehicle Come to the entry gate.
+Entry gate check the parking lot , for any floor is there any parking slot is available for mention vehicle type
+If available block that parking slot
+Generate the ticket and send to the driver
+
+Exit Flow -
+
+Vehicle come to the exit gate
+Provide the ticket.
+Free the occupied space.
+Generate the charge. Based on the fee strategy
+Get the payment based on the payment strategy
+Vehicle exit.
+
+
+
+
